@@ -1,0 +1,8 @@
+# Deployment output and credentials
+*.pem
+instance-info.txt
+ec2-trust-policy.json
+
+# Python cache files
+__pycache__/
+*.py[cod]
